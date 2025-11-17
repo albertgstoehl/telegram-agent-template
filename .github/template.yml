@@ -1,0 +1,7 @@
+name: Telegram Agent Template
+description: Reusable foundation for building Telegram bots with Claude Agent SDK
+labels:
+  - telegram-bot
+  - claude
+  - agent-sdk
+  - template
