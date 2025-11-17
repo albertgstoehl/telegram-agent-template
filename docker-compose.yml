@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  bot:
+    build: .
+    container_name: telegram-bot
+    restart: unless-stopped
+    volumes:
+      # Mount Claude credentials from host (read-only)
+      - ~/.claude/.credentials.json:/root/.claude/.credentials.json:ro
+      # Persist data directory
+      - ./data:/app/data
+    env_file:
+      - .env
+    environment:
+      - DATA_DIR=/app/data
